@@ -1,0 +1,15 @@
+===== ESTADO DE CUENTA =====
+
+Detalle de transacciones:
+  #1 - Supermercado La Colonia        $     45.50
+  #2 - Gasolinera Puma                $     30.00
+  #3 - Restaurante El Patio           $     22.75
+  #4 - Compra en línea Amazon         $     89.99
+  #5 - Farmacia Fischel               $     15.30
+
+Monto total de contado:         $    203.54
+Monto total con interés (2.6%): $    208.83
+Cash back (0.1% del contado):   $      0.20
+Monto final a pagar:            $    208.63
+
+=============================
